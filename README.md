@@ -77,19 +77,14 @@ Thats it, nothing much complicated. Its good for giving power to 3.3V microcontr
 
 ---
 
-## 3D Top View
+## 3D View
 
 <p align="center">
-<img src="images/3d_top.png" width="900">
+<img src="https://github.com/user-attachments/assets/6068f21e-874f-4195-b82b-6594db702598" width="900">
+
 </p>
 
 ---
-
-## 3D Bottom View
-
-<p align="center">
-<img src="images/3d_bottom.png" width="900">
-</p>
 
 
 
