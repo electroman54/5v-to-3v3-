@@ -64,7 +64,8 @@ Thats it, nothing much complicated. Its good for giving power to 3.3V microcontr
 ## Schematic
 
 <p align="center">
-<img src="images/schematic.png" width="900">
+<img src="https://github.com/user-attachments/assets/ad006797-5619-4027-81ed-8854ae86cf18" width="900">
+
 </p>
 
 ---
@@ -72,7 +73,8 @@ Thats it, nothing much complicated. Its good for giving power to 3.3V microcontr
 ## PCB Layout
 
 <p align="center">
-<img src="images/layout.png" width="900">
+<img src="https://github.com/user-attachments/assets/1ad3dfcb-de76-4c07-8217-2c73dbc2181e" width="900">
+
 </p>
 
 ---
